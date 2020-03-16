@@ -18,3 +18,4 @@ __Welcome to the TankFire-Incompelete wiki!
 
 ### 3. Have a good time with you!
 
+_If you have any questions please contact me (QQ: 2534984006 Email: 2534984006@qq.com)_
