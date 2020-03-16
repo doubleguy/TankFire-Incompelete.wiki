@@ -7,11 +7,13 @@ Welcome to the TankFire-Incompelete wiki!
 ![](https://github.com/doubleguy/Image/blob/master/1.png)
 
 ### 2. Change your TankFire project that you have downloaded address.
-     For example: if your download path is D:\Java,you will get a Folder which path is  D:\Java\TankFire-Incompelete-master.
+     For example: if your download path is D:\Java,you will get a Folder 
+which path is  D:\Java\TankFire-Incompelete-master.
 
 ![](https://github.com/doubleguy/Image/blob/master/2.png)
 
-     Next,we open the project with Intellij IDEA and press **ctrl**+**r** to change my project address to your project address like this: 
+     Next,we open the project with Intellij IDEA and press **ctrl**+**r**
+to change my project address to your project address like this: 
 
 ![](https://github.com/doubleguy/Image/blob/master/3.png)
 
